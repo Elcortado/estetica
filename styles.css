@@ -44,7 +44,7 @@ nav a{text-decoration:none;font-size:.95rem}
 .service-card:hover{transform:translateY(-8px);border-color:rgba(91,60,147,.3);box-shadow:0 22px 42px rgba(63,39,117,.16)}
 .service-card:hover::before{transform:scale(1.4)}
 .service-card:hover::after{transform:scaleX(1)}
-.service-card__image{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:var(--l)}
+.service-card__image{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;background:var(--l)}
 .service-card__image::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,29,68,0) 42%,rgba(42,29,68,.26) 100%);pointer-events:none}
 .service-card__image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s ease,filter .55s ease}
 .service-card__body{position:relative;display:flex;flex-direction:column;min-height:238px;padding:22px 24px 24px}
@@ -281,7 +281,7 @@ footer p{color:#d9cdf0;font-size:.93rem}
 .treatment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .treatment-card{display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid rgba(91,60,147,.13);border-radius:18px;box-shadow:0 12px 28px rgba(63,39,117,.07);animation:service-rise .7s var(--delay) both;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
 .treatment-card:hover{transform:translateY(-8px);border-color:rgba(91,60,147,.28);box-shadow:0 22px 42px rgba(63,39,117,.15)}
-.treatment-card__image{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--l)}
+.treatment-card__image{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--l)}
 .treatment-card__image::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,29,68,0) 45%,rgba(42,29,68,.24) 100%);pointer-events:none}
 .treatment-card__image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s ease,filter .55s ease}
 .treatment-card:hover .treatment-card__image img{transform:scale(1.07);filter:saturate(1.1)}
